@@ -9,6 +9,7 @@ Carpetas que se expanden en el lugar, widgets sobre vidrio y una caja de selecci
 
 <img src="https://img.shields.io/github/v/release/JOFLEY/nido-releases?style=flat-square&label=versi%C3%B3n&color=8957E5" alt="Versión" />
 <img src="https://img.shields.io/github/downloads/JOFLEY/nido-releases/total?style=flat-square&label=descargas&color=2EA043" alt="Descargas" />
+<a href="https://nido.serfley.com"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fnido-contador.nidoapp.workers.dev%2Finsignia%3Fque%3Dmes&style=flat-square&cacheSeconds=300" alt="Personas que usan Nido" /></a>
 <img src="https://img.shields.io/badge/Windows-10_%7C_11-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Windows 10 | 11" />
 
 <br/><br/>
